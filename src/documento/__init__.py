@@ -38,4 +38,4 @@ def main() -> None:
     args = parse_args()
 
     # Serve the OpenAPI documentation
-    serve(f"{args.url}/openapi", args.theme, args.host, args.port)
+    serve(f"{args.url}/_openapi", args.theme, args.host, args.port)
